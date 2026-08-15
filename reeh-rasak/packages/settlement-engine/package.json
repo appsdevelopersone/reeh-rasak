@@ -1,0 +1,12 @@
+{
+  "name": "@reeh-rasak/settlement-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "محرك التسوية المالية النقي (pure functions) - ريّح راسك",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  }
+}

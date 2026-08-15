@@ -1,0 +1,14 @@
+{
+  "name": "reeh-rasak",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ريّح راسك — تطبيق إدارة المصروفات والتسويات الجماعية. صاحب المشروع: أمجد حمودة",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "test:settlement": "npm run test --workspace=packages/settlement-engine",
+    "dev": "npm run dev --workspace=apps/web"
+  }
+}

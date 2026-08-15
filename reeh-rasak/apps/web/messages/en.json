@@ -1,0 +1,61 @@
+{
+  "common": {
+    "appName": "Reeh Rasak",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "Something went wrong, please try again",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "home": {
+    "title": "Reeh Rasak",
+    "createCase": "Create New Case",
+    "joinByCode": "Join with Code",
+    "myCases": "My Cases",
+    "activeCases": "Active Cases",
+    "pastCases": "Past Cases"
+  },
+  "case": {
+    "name": "Case Name",
+    "currency": "Currency",
+    "description": "Description",
+    "shareCode": "Share Code",
+    "participants": "Participants",
+    "close": "Close Case",
+    "reopen": "Reopen Case",
+    "closed": "Closed",
+    "active": "Active",
+    "wantsToJoin": "wants to join",
+    "approve": "Approve",
+    "reject": "Reject"
+  },
+  "expense": {
+    "add": "Add Expense",
+    "title": "What was purchased or paid?",
+    "amount": "Amount",
+    "paidBy": "Who paid?",
+    "beneficiaries": "Who is this expense for?",
+    "everyone": "Everyone",
+    "specificPeople": "Specific people",
+    "notes": "Notes (optional)"
+  },
+  "settlement": {
+    "youAreOwed": "is owed",
+    "youOwe": "owes",
+    "settled": "Settlement complete",
+    "pays": "pays",
+    "to": "to",
+    "sharePurchases": "Share Purchase List",
+    "shareSettlement": "Share Settlement",
+    "shareSummary": "Share Case Summary"
+  },
+  "help": {
+    "beneficiariesHelp": "Select who shares the cost of this expense. If it is for everyone, leave it on Everyone.",
+    "owedToYouHelp": "This means the person paid more than their share, so they should be reimbursed this amount.",
+    "youOweHelp": "This means the person paid less than their share, so they need to pay the difference."
+  }
+}
